@@ -1,0 +1,7 @@
+{
+  "uuid": "touchscreen-toggle@local",
+  "name": "Touchscreen Toggle",
+  "description": "Quick Settings toggle to turn the touchscreen on and off. The pen is not affected.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "version": 1
+}
