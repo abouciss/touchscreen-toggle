@@ -18,8 +18,8 @@ Works on GNOME 45–51, on Wayland and X11.
 ## Install
 
 ```sh
-git clone <this repo> ~/Projects/touchscreen-toggle
-cd ~/Projects/touchscreen-toggle
+git clone https://github.com/abouciss/touchscreen-toggle.git
+cd touchscreen-toggle
 ./install.sh
 ```
 
