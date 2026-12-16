@@ -105,3 +105,7 @@ If it isn't, run `./install.sh` again.
 
 **"No touchscreen found".** udev doesn't classify any device as a touchscreen. Check
 with `udevadm info /sys/class/input/inputN | grep ID_INPUT`.
+
+## License
+
+[MIT](LICENSE)
