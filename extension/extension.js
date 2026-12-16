@@ -7,7 +7,7 @@ import * as Main from 'resource:///org/gnome/shell/ui/main.js';
 import {QuickToggle, SystemIndicator} from 'resource:///org/gnome/shell/ui/quickSettings.js';
 
 // Touchscreens are switched off with the kernel's per-device `inhibited`
-// attribute. A udev rule (99-touchscreen-toggle.rules) makes that attribute
+// attribute. A udev rule (udev/99-touchscreen-toggle.rules.in) makes that attribute
 // writable by the logged-in user, so no password prompt is needed.
 
 const STATE_FILE = GLib.build_filenamev([GLib.get_user_config_dir(), 'touchscreen-toggle', 'disabled']);
