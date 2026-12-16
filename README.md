@@ -5,6 +5,8 @@ behind the clock, battery and volume icons in the top bar). Turn finger touch of
 you don't want it, such as when you're drawing with a stylus, cleaning the screen or
 reading. Turn it back on with one click.
 
+![The Touchscreen toggle in GNOME Quick Settings, switched off, with the touch-disabled icon in the top bar](screenshot.png)
+
 - Only touchscreens are switched off. **Pens and styluses keep working**, and so do the
   touchpad and keyboard.
 - While touch is off, a "touch disabled" icon appears in the top bar.
